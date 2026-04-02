@@ -1,0 +1,22 @@
+Ściąga: Struktura Garage-Infrastructure
+Struktura Projektu Garage-Infrastructure
+
+1.  Katalog services/ (Klocki)
+    Tu trafia wszystko, co dotyczy konkretnej aplikacji.
+
+  - hello-java/src/: Kod źródłowy Javy.
+  - hello-java/Dockerfile: Instrukcja budowania obrazu.
+  - hello-java/deploy/: Manifesty Helma specyficzne dla tej aplikacji (templates i domyślne values).
+
+2.  Katalog infrastructure/ (Dyrygent)
+    Tu zarządzasz całym środowiskiem i sprzętem.
+
+  - main-stack/ (Umbrella Chart): Serce systemu. Tu w Chart.yaml definiujesz zależności, a w values-*.yaml konfigurujesz środowiska (homelab vs aws).
+  - terraform/: Skrypty tworzące maszyny i sieć.
+  - ansible/: Skrypty konfigurujące system operacyjny i instalujące K3s.
+
+3.  Główne katalogi (Zarządzanie)
+
+  - .github/workflows/: Pipelines (automatyzacja).
+  - .gitignore: Ignorowanie folderu .idea/ i śmieci.
+  - scripts/: Skrypty pomocnicze.

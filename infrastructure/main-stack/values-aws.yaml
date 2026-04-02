@@ -1,0 +1,7 @@
+hello-java:
+  service:
+    type: LoadBalancer
+  replicaCount: 3
+
+auth-service:
+  replicaCount: 3

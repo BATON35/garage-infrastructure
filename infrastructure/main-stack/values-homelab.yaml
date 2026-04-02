@@ -1,0 +1,8 @@
+hello-java:
+  service:
+    type: NodePort
+    nodePort: 31675
+  replicaCount: 1
+
+auth-service:
+  replicaCount: 1

@@ -1,0 +1,14 @@
+apiVersion: v2
+name: main-stack
+description: Umbrella chart for the entire Homelab stack
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
+
+dependencies:
+  - name: hello-java
+    version: 0.1.0
+    repository: "file://../../services/hello-java/deploy"
+  - name: auth-service
+    version: 0.1.0
+    repository: "file://../../services/auth-service/deploy"
