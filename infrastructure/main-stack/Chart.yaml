@@ -8,7 +8,7 @@ appVersion: "1.0.0"
 dependencies:
   - name: hello-java
     version: 0.1.0
-    repository: "file://../../services/hello-java/deploy"
+    repository: "file://../../services/hello-java/chart"
   - name: auth-service
     version: 0.1.0
-    repository: "file://../../services/auth-service/deploy"
+    repository: "file://../../services/auth-service/chart"

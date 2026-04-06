@@ -6,7 +6,7 @@ Struktura Projektu Garage-Infrastructure
 
   - hello-java/src/: Kod źródłowy Javy.
   - hello-java/Dockerfile: Instrukcja budowania obrazu.
-  - hello-java/deploy/: Manifesty Helma specyficzne dla tej aplikacji (templates i domyślne values).
+  - hello-java/chart/: Manifesty Helma specyficzne dla tej aplikacji (templates i domyślne values).
 
 2.  Katalog infrastructure/ (Dyrygent)
     Tu zarządzasz całym środowiskiem i sprzętem.
