@@ -1,0 +1,64 @@
+# ----------------------------
+# IntelliJ IDEA / JetBrains
+# ----------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ----------------------------
+# Spring / Java (Maven/Gradle)
+# ----------------------------
+target/
+build/
+.gradle/
+!.mvn/wrapper/maven-wrapper.jar
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+
+# ----------------------------
+# Terraform
+# ----------------------------
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+*.tfplan
+
+# ----------------------------
+# Ansible
+# ----------------------------
+*.retry
+.ansible/
+*.fact
+
+# ----------------------------
+# Helm
+# ----------------------------
+**/charts/
+**/Chart.lock
+**/*.tgz
+
+# ----------------------------
+# Kubernetes / kubeconfigs
+# ----------------------------
+*.kubeconfig
+*.kubeconfig.yaml
+*kubeconfig*
+
+# ----------------------------
+# OS / editor misc
+# ----------------------------
+.DS_Store
+Thumbs.db
