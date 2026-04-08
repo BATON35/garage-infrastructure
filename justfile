@@ -40,6 +40,10 @@ ps:
 logs pod:
     kubectl logs {{pod}}
 
+# [HELM] Install/upgrade hello-java into namespace "hello"
+deploy-hello:
+    helm upgrade --install hello-java ./services/hello-java/chart -n hello --create-namespace
+
 # [CLEAN] Delete Minikube
 clean:
     @echo "⚠️ WARNING: Destroying local cluster..."
