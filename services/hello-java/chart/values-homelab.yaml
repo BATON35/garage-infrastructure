@@ -1,0 +1,18 @@
+replicaCount: 1
+
+service:
+  type: ClusterIP
+  port: 8080
+
+ingress:
+  enabled: true
+  # For K3s default Traefik you can set: "traefik"
+  className: ""
+  host: hello.192.168.1.140.nip.io
+  path: /
+  pathType: Prefix
+  annotations: {}
+  tls:
+    enabled: false
+    secretName: ""
+
