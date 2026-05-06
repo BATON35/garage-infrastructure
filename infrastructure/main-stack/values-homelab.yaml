@@ -3,6 +3,15 @@ hello-java:
     type: NodePort
     nodePort: 31675
   replicaCount: 1
+  ingress:
+    enabled: true
+    className: ""
+    host: hello.192.168.1.140.nip.io
+    path: /
+    pathType: Prefix
+    annotations: {}
+    tls:
+      enabled: false
 
 auth-service:
   replicaCount: 1

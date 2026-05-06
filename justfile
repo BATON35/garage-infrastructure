@@ -42,7 +42,7 @@ logs pod:
 
 # [HELM] Install/upgrade hello-java into namespace "hello"
 deploy-hello:
-    helm upgrade --install hello-java ./services/hello-java/chart -n hello --create-namespace
+    helm upgrade --install hello-java ./services/hello-java/chart -n hello --create-namespace -f ./services/hello-java/chart/values-minikube.yaml
 
 # [CLEAN] Delete Minikube
 clean:

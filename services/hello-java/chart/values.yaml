@@ -12,12 +12,4 @@ service:
 
 ingress:
   enabled: false
-  className: ""
-  host: ""
-  path: /
-  pathType: Prefix
-  annotations: {}
-  tls:
-    enabled: false
-    secretName: ""
 
